@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "elm-core"
+version = "1.0.0"
+description = "Extensible Longevity Model: ITP-calibrated mechanistic ODE model of mouse aging"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { file = "LICENSE" }
+authors = [
+    { name = "Silmon James Biggs", email = "james@longrun.bio" }
+]
+keywords = ["aging", "longevity", "ode", "ITP", "mouse", "lifespan", "mechanistic-model"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+    "Topic :: Scientific/Engineering :: Mathematics",
+]
+dependencies = [
+    "numpy>=1.21",
+    "scipy>=1.7",
+    "matplotlib>=3.5",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+    "jupyter>=1.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/silmonbiggs/elm-core"
+Repository = "https://github.com/silmonbiggs/elm-core"
+Issues = "https://github.com/silmonbiggs/elm-core/issues"
+
+[tool.setuptools]
+packages = ["elm"]
